@@ -1,0 +1,5 @@
+getContent: Descarga los pdfs e imágenes contenidos dentro de las páginas indicadas dentro del código. Además, extrae el texto de los pdfs y de las páginas web para después ponerla en distintos archivos txt. Se descargan en la carpeta de llamada salida, dividiendo el contenido según su origen. Por otro lado, utilizando un crawler se buscan los enlaces contenidos dentro de los archivos, repitiendo el proceso de extracción de texto y enlaces con un nivel de profundidad variable. 
+
+procesado_imagenes: Utilizando el API de Gemini, se extrae el texto de las imágenes contenidas en la carpeta imagenes_apuntes, las cuales contienen apuntes médicos. Estas se guardan en la carpeta de nombre texto_imagenes.
+
+concatTxt: Recibe las carpetas que contienen los archivos txt con el texto extraído previamente de las imágenes, páginas web y pdfs para unificarlos en un solo archivo de texto. Tras eso, se limpia todo el archivo para que sea fácilmente legible.
